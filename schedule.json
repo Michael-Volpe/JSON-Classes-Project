@@ -1,0 +1,58 @@
+{
+  "A": [
+    { "block": 1, "class": "Applied Art 1", "teacher": "Sharkey, Andrew", "room": "A103 S1" },
+    { "block": 2, "class": "AP Computer Science A", "teacher": "HOAGLAND, JENNIFER", "room": "B108 FY" },
+    { "block": 3, "class": "Honors NJIT IS219 Advanced Website Development W", "teacher": "Herbert, Megan", "room": "B114 FY" },
+    { "block": 4, "class": "Physical Ed 12", "teacher": "Withstandley, Jack", "room": "GYM Q2" },
+    { "block": 5, "class": "Graphic Design & Photography", "teacher": "Jennings, Thomas", "room": "B106 FY" }
+  ],
+
+  "B": [
+    { "block": 1, "class": "Honors Cybersecurity & Computer Programming", "teacher": "Patterson, David", "room": "D201 FY" },
+    { "block": 2, "class": "Applied Art 1", "teacher": "Sharkey, Andrew", "room": "A103 S1" },
+    { "block": 3, "class": "AP Computer Science A", "teacher": "HOAGLAND, JENNIFER", "room": "B108 FY" },
+    { "block": 4, "class": "BCC ENG121 The Writing Process", "teacher": "Bellamy, Roxana", "room": "C114 S1" },
+    { "block": 5, "class": "Physical Ed 12", "teacher": "Withstandley, Jack", "room": "GYM Q2" }
+  ],
+
+  "C": [
+    { "block": 1, "class": "Honors NJIT IS219 Advanced Website Development W", "teacher": "Herbert, Megan", "room": "B114 FY" },
+    { "block": 2, "class": "Honors Cybersecurity & Computer Programming", "teacher": "Patterson, David", "room": "D201 FY" },
+    { "block": 3, "class": "Applied Art 1", "teacher": "Sharkey, Andrew", "room": "A103 S1" },
+    { "block": 4, "class": "Graphic Design & Photography", "teacher": "Jennings, Thomas", "room": "B106 FY" },
+    { "block": 5, "class": "BCC ENG121 The Writing Process", "teacher": "Bellamy, Roxana", "room": "C114 S1" }
+  ],
+
+  "D": [
+    { "block": 1, "class": "AP Computer Science A", "teacher": "HOAGLAND, JENNIFER", "room": "B108 FY" },
+    { "block": 2, "class": "Honors NJIT IS219 Advanced Website Development W", "teacher": "Herbert, Megan", "room": "B114 FY" },
+    { "block": 3, "class": "Honors Cybersecurity & Computer Programming", "teacher": "Patterson, David", "room": "D201 FY" },
+    { "block": 4, "class": "Physical Ed 12", "teacher": "Withstandley, Jack", "room": "GYM Q2" },
+    { "block": 5, "class": "Graphic Design & Photography", "teacher": "Jennings, Thomas", "room": "B106 FY" }
+  ],
+
+  "E": [
+    { "block": 1, "class": "Applied Art 1", "teacher": "Sharkey, Andrew", "room": "A103 S1" },
+    { "block": 2, "class": "AP Computer Science A", "teacher": "HOAGLAND, JENNIFER", "room": "B108 FY" },
+    { "block": 3, "class": "Honors NJIT IS219 Advanced Website Development W", "teacher": "Herbert, Megan", "room": "B114 FY" },
+    { "block": 4, "class": "BCC ENG121 The Writing Process", "teacher": "Bellamy, Roxana", "room": "C114 S1" },
+    { "block": 5, "class": "Physical Ed 12", "teacher": "Withstandley, Jack", "room": "GYM Q2" }
+  ],
+
+  "F": [
+    { "block": 1, "class": "Honors Cybersecurity & Computer Programming", "teacher": "Patterson, David", "room": "D201 FY" },
+    { "block": 2, "class": "Applied Art 1", "teacher": "Sharkey, Andrew", "room": "A103 S1" },
+    { "block": 3, "class": "AP Computer Science A", "teacher": "HOAGLAND, JENNIFER", "room": "B108 FY" },
+    { "block": 4, "class": "Graphic Design & Photography", "teacher": "Jennings, Thomas", "room": "B106 FY" },
+    { "block": 5, "class": "BCC ENG121 The Writing Process", "teacher": "Bellamy, Roxana", "room": "C114 S1" }
+  ],
+
+  "G": [
+    { "block": 1, "class": "Honors NJIT IS219 Advanced Website Development W", "teacher": "Herbert, Megan", "room": "B114 FY" },
+    { "block": 2, "class": "Honors Cybersecurity & Computer Programming", "teacher": "Patterson, David", "room": "D201 FY" },
+    { "block": 3, "class": "BCC ENG121 The Writing Process", "teacher": "Bellamy, Roxana", "room": "C114 S1" },
+    { "block": 4, "class": "Physical Ed 12", "teacher": "Withstandley, Jack", "room": "GYM Q2" },
+    { "block": 5, "class": "Graphic Design & Photography", "teacher": "Jennings, Thomas", "room": "B106 FY" }
+  ]
+}
+
